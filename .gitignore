@@ -1,0 +1,36 @@
+# ---- 训练产物 ----
+logs/
+outputs/
+wandb/
+checkpoints/
+*.pt
+*.ckpt
+*.onnx
+*.tfevents.*
+
+# ---- 编译产物 ----
+build/
+build_local/
+*.o
+*.a
+*.so
+*.so.*
+
+# ---- 大体积外部仓库（各自有独立 .git，按需自行管理，不纳入本仓库）----
+unitree_ros/
+unitree_sdk2/
+sim2sim/unitree_mujoco/
+# mujoco 软链
+sim2sim/unitree_mujoco/simulate/mujoco
+
+# ---- IsaacLab / USD 资源 ----
+*.usd
+*.usda
+assets/*.usd*
+
+# ---- 杂项 ----
+__pycache__/
+*.pyc
+.venv/
+.vscode/
+.DS_Store
